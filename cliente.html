@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Área do cliente · Tiago Franco Fotografia</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#121110">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f3ef;--ink:#121110;--soft:#5d5a55;--line:#d9d6cf;--moss:#3f4a3c;--serif:"Instrument Serif",Georgia,serif;--sans:"Manrope",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ph{position:relative;background:#121110}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92}
+main{display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:clamp(28px,5vw,72px)}
+.logo{font:400 24px var(--serif);text-decoration:none}
+h1{font:400 clamp(44px,6vw,84px)/1 var(--serif);margin:0 0 24px;text-wrap:balance}
+h1 i{color:var(--moss)}
+p{margin:0 0 16px;max-width:460px;color:var(--soft);font-size:17px}
+ol{margin:28px 0 0;padding:0;list-style:none;border-top:1px solid var(--ink);max-width:460px}
+li{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:42px 1fr;font-size:15px}
+li b{font:400 22px/1.2 var(--serif)}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;margin-top:32px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500;transition:background .25s}
+.btn:hover{background:var(--moss)}
+.btn:focus-visible{outline:2px solid var(--moss);outline-offset:3px}
+small{font-size:13px;color:var(--soft)}
+@media(max-width:800px){body{grid-template-columns:1fr}.ph{height:38svh}}
+</style>
+</head>
+<body>
+<div class="ph"><img src="fotos/img_8027-2-2560x1706.jpg" alt="Casal ao pôr do sol no campo, foto de Tiago Franco"></div>
+<main>
+  <a class="logo" href="./">Tiago Franco</a>
+  <div>
+    <h1>Área do <i>cliente</i></h1>
+    <p>Aqui é onde você escolhe as fotos do seu ensaio e recebe as finais.</p>
+    <ol>
+      <li><b>1</b><span>Depois do ensaio, você recebe pelo WhatsApp um link só seu, com as prévias.</span></li>
+      <li><b>2</b><span>Marque as favoritas, dentro da quantidade do seu pacote, e confirme a seleção.</span></li>
+      <li><b>3</b><span>Eu edito as escolhidas e envio o link para baixar as fotos em alta resolução.</span></li>
+    </ol>
+    <a class="btn" href="https://wa.me/5542998574638?text=Ol%C3%A1!%20Quero%20o%20link%20da%20minha%20sele%C3%A7%C3%A3o%20de%20fotos." target="_blank" rel="noopener">Não achou seu link? Fale comigo</a>
+  </div>
+  <small>Campo Largo · Paraná · Região Metropolitana de Curitiba</small>
+</main>
+</body>
+</html>
